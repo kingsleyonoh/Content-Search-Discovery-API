@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Test
+coverage/
+
+# Docker
+.docker/
+
+# AI Workflow System (proprietary — do not publish)
+.agent/workflows/
+
+# Internal project planning
+docs/progress.md
+docs/*PRD*.md
+docs/*prd*.md
+
+# Logs
+*.log
+npm-debug.log*
